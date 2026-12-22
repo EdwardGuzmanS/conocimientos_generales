@@ -4,6 +4,11 @@ Scripts en Python para clasificar cada píxel de la colada como escoria o fase o
 
 **No incluye datos.** Las grabaciones, los frames, las etiquetas y los resultados son internos de RS2M/BHP y no se publican aquí.
 
+## Criterio: intensidad, no área
+La clasificación se hace por **intensidad**. En el método principal (umbral relativo), cada píxel se compara con el brillo normal de la colada en ese punto, y es fase oscura si queda por debajo del umbral.
+
+El **área** es una característica a tener en cuenta, pero no decide qué material es. Aquí se usa para descartar el ruido de pocos píxeles, para informar qué parte de la colada ocupa la mancha y para elegir los frames de ejemplo.
+
 ## Requisitos
 Una GPU NVIDIA, el `requirements.txt` del repositorio y además:
 

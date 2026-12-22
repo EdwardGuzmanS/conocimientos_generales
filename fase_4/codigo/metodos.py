@@ -1,6 +1,7 @@
 """Paso 2: los métodos de la Fase 3, aplicados a un lote de frames en la GPU.
 
 Todos responden lo mismo: ¿qué píxeles de la colada son "fase oscura" (candidata a blíster)?
+La clasificación se basa en la intensidad. El área solo descarta el ruido de pocos píxeles (AREA_MIN).
 Entrada: a (lote, 400, 400) en cuentas, r (ROI de la colada), M (brillo normal de la colada).
 """
 import cupy as cp
